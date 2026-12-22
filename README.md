@@ -1,6 +1,6 @@
 ### Hi, I'm Lawynn
 
-I'm a senior software engineer and tech lead in Toronto. I lead the platform team behind Super.com's biggest fintech product, and I build with AI.
+I'm a senior software engineer and tech lead in Toronto with 10+ years of experience. I lead the platform team behind Super.com's biggest fintech product, and I build with AI.
 
 - [Rehearsal Room](https://lawynnj.github.io/works/rehearsal-room): practise a presentation in front of an AI audience that interrupts
 - [Impostor](https://lawynnj.github.io/works/impostor-word-game): teaching a model to write fair hints for a party game
