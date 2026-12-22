@@ -6,6 +6,11 @@ I'm a senior software engineer and tech lead in Toronto. I lead the platform tea
 - [Impostor](https://lawynnj.github.io/works/impostor-word-game): teaching a model to write fair hints for a party game
 - [My portfolio](https://lawynnj.github.io/works/this-site): rebuilt by an agent, with the checks and mistakes written up
 
-AI agents, LLM evals, MCP, Python, TypeScript, React, FastAPI, Postgres, Kafka, AWS, Kubernetes
+**Skills**
+
+- **AI:** AI agents, LLM evals, MCP
+- **Product:** TypeScript, React, A/B testing
+- **Backend:** Python, FastAPI, Postgres, Kafka
+- **Platform:** AWS, Kubernetes, Docker
 
 [Portfolio](https://lawynnj.github.io) · [LinkedIn](https://www.linkedin.com/in/lawynn-jana-35866797/)
