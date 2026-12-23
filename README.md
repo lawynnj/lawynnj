@@ -4,7 +4,6 @@ I'm a senior software engineer and tech lead in Toronto with 10+ years of experi
 
 - [Rehearsal Room](https://lawynnj.github.io/works/rehearsal-room): practise a presentation in front of an AI audience that interrupts
 - [Impostor](https://lawynnj.github.io/works/impostor-word-game): teaching a model to write fair hints for a party game
-- [My portfolio](https://lawynnj.github.io/works/this-site): rebuilt by an agent, with the checks and mistakes written up
 
 **Skills**
 
